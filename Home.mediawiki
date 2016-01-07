@@ -17,8 +17,10 @@
 </blockquote>
 ==== 请求方式： ====
 
-<pre>GET https://api.sdk.yangcong.com/qrcode_for_auth HTTP/1.1
-Accept: application/json</pre>
+<pre>
+GET https://api.sdk.yangcong.com/qrcode_for_auth HTTP/1.1
+Accept: application/json
+</pre>
 ==== 请求参数： ====
 
 {|
@@ -62,24 +64,30 @@ Accept: application/json</pre>
 
 <ul>
 <li><p>默认调用示例：</p>
-<pre>{
-  &quot;app_id&quot;: &quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,
-  &quot;signature&quot;: &quot;a324467d570715b04297c0b602700a1cbbd335c6&quot;
-}</pre></li>
+<pre>
+{
+  "app_id": "IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4",
+  "signature": "a324467d570715b04297c0b602700a1cbbd335c6"
+}
+</pre></li>
 <li><p>定制调用示例：</p>
-<pre>{
-  &quot;app_id&quot;: &quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,
-  &quot;auth_type&quot;: 3,
-  &quot;action_type&quot;: &quot;%e6%89%ab%e7%a0%81&quot;,
-  &quot;action_details&quot;: &quot;%e6%9d%a5%e8%87%aa%e6%b4%8b%e8%91%b1SDK%e6%bc%94%e7%a4%ba%e7%a8%8b%e5%ba%8f&quot;,
-  &quot;signature&quot;: &quot;cb16160f9c20c612367db826836e41d37987b9f2&quot;
-}</pre></li>
+<pre>
+{
+  "app_id": "IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4",
+  "auth_type": 3,
+  "action_type": "%e6%89%ab%e7%a0%81",
+  "action_details": "%e6%9d%a5%e8%87%aa%e6%b4%8b%e8%91%b1SDK%e6%bc%94%e7%a4%ba%e7%a8%8b%e5%ba%8f",
+  "signature": "cb16160f9c20c612367db826836e41d37987b9f2"
+}
+</pre></li>
 <li><p>回调调用示例：</p>
-<pre>{
-  &quot;app_id&quot;: &quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,
-  &quot;callback&quot;: &quot;https%3a%2f%2fwww.callback.com&quot;,
-  &quot;signature&quot;: &quot;9baa5a9dc00baa5f10e85696231bef521322679b&quot;
-}</pre></li></ul>
+<pre>
+{
+  "app_id": "IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4",
+  "callback": "https%3a%2f%2fwww.callback.com",
+  "signature": "9baa5a9dc00baa5f10e85696231bef521322679b"
+}
+</pre></li></ul>
 
 ==== 返回参数： ====
 
@@ -122,14 +130,16 @@ Accept: application/json</pre>
 
 ==== 返回示例： ====
 
-<pre>{
-    &quot;status&quot;: 200,
-    &quot;description&quot;: &quot;success&quot;,
-    &quot;event_id&quot;: &quot;76c58faf8222dc3ac9d5806ab4d2b3022d20595a&quot;,
-    &quot;qrcode_url&quot;: &quot;https://qrbj01.yangcong.com/097caaf4-9cc4-4251-9439-4f6fc1bf7e4c&quot;,
-    &quot;qrcode_data&quot;: &quot;http://yc.im/5e6992ba80a313314bbd14f021bdd05e438a4920&quot;,
-    &quot;signature&quot;: &quot;8bffab598519014953f9d706d5b2ef6db69ac640&quot;
-}</pre>
+<pre>
+{
+    "status": 200,
+    "description": "success",
+    "event_id": "76c58faf8222dc3ac9d5806ab4d2b3022d20595a",
+    "qrcode_url": "https://qrbj01.yangcong.com/097caaf4-9cc4-4251-9439-4f6fc1bf7e4c",
+    "qrcode_data": "http://yc.im/5e6992ba80a313314bbd14f021bdd05e438a4920",
+    "signature": "8bffab598519014953f9d706d5b2ef6db69ac640"
+}
+</pre>
 === 查询验证事件的结果（Check YangAuth Result） ===
 
 <hr>
@@ -139,8 +149,10 @@ Accept: application/json</pre>
 </blockquote>
 ==== 请求方式： ====
 
-<pre>GET https://api.sdk.yangcong.com/event_result HTTP/1.1
-Accept: application/json</pre>
+<pre>
+GET https://api.sdk.yangcong.com/event_result HTTP/1.1
+Accept: application/json
+</pre>
 ==== 请求参数： ====
 
 {|
@@ -167,11 +179,13 @@ Accept: application/json</pre>
 
 ==== 请求示例： ====
 
-<pre>{
-  &quot;app_id&quot;: &quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,
-  &quot;event_id&quot;: &quot;7e6d347b197d40b193804a53106681185e66657e&quot;,
-  &quot;signature&quot;: &quot;fe1ec067f281b1e138370d1c1aae68f4f9168b00&quot;
-}</pre>
+<pre>
+{
+  "app_id": "IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4",
+  "event_id": "7e6d347b197d40b193804a53106681185e66657e",
+  "signature": "fe1ec067f281b1e138370d1c1aae68f4f9168b00"
+}
+</pre>
 ==== 返回参数： ====
 
 {|
@@ -210,18 +224,22 @@ Accept: application/json</pre>
 
 <ul>
 <li><p>当用户还没完成验证操作的时候：</p>
-<pre>{
-&quot;status&quot;: 602,
-&quot;description&quot;: &quot;no user agree,retry&quot;
-}</pre></li>
+<pre>
+{
+    "status": 602,
+    "description": "no user agree,retry"
+}
+</pre></li>
 <li><p>当用户已经完成验证操作的时候：</p>
-<pre>{
-&quot;status&quot;: 200,
-&quot;event_id&quot;: &quot;003f3652824d1ac6d80cf45cfcd054b70126612d&quot;,
-&quot;signature&quot;: &quot;4438d0093d94553216fb9766ea67fde6ef00b5b5&quot;,
-&quot;description&quot;: &quot;success&quot;,
-&quot;uid&quot;: &quot;ZhangSan&quot;
-}</pre></li></ul>
+<pre>
+{
+    "status": 200,
+    "event_id": "003f3652824d1ac6d80cf45cfcd054b70126612d",
+    "signature": "4438d0093d94553216fb9766ea67fde6ef00b5b5",
+    "description": "success",
+    "uid": "ZhangSan"
+}
+</pre></li></ul>
 
 === 发起推送验证事件（Ask YangAuth Push） ===
 
@@ -232,8 +250,10 @@ Accept: application/json</pre>
 </blockquote>
 ==== 请求方式： ====
 
-<pre>POST https://api.sdk.yangcong.com/realtime_authorization HTTP/1.1
-Accept: application/json</pre>
+<pre>
+POST https://api.sdk.yangcong.com/realtime_authorization HTTP/1.1
+Accept: application/json
+</pre>
 ==== 请求参数： ====
 
 {|
@@ -282,27 +302,33 @@ Accept: application/json</pre>
 
 <ul>
 <li><p>默认调用示例：</p>
-<pre>{
-  &quot;app_id&quot;: &quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,
-  &quot;uid&quot;: &quot;ZhangSan&quot;,
-  &quot;signature&quot;: &quot;85b10201427c202c923ac6e9d54d156c0fcdd1aa&quot;
-}</pre></li>
+<pre>
+{
+  "app_id": "IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4",
+  "uid": "ZhangSan",
+  "signature": "85b10201427c202c923ac6e9d54d156c0fcdd1aa"
+}
+</pre></li>
 <li><p>定制调用示例：</p>
-<pre>{
-  &quot;app_id&quot;: &quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,
-  &quot;uid&quot;: &quot;ZhangSan&quot;,
-  &quot;auth_type&quot;: 3,
-  &quot;action_type&quot;: &quot;%e6%8e%a8%e9%80%81&quot;,
-  &quot;action_details&quot;: &quot;%e6%9d%a5%e8%87%aa%e6%b4%8b%e8%91%b1SDK%e6%bc%94%e7%a4%ba%e7%a8%8b%e5%ba%8f&quot;,
-  &quot;signature&quot;: &quot;f22f1bda458daa82e32c094fb8b8f153edb51413&quot;
-}</pre></li>
+<pre>
+{
+  "app_id": "IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4",
+  "uid": "ZhangSan",
+  "auth_type": 3,
+  "action_type": "%e6%8e%a8%e9%80%81",
+  "action_details": "%e6%9d%a5%e8%87%aa%e6%b4%8b%e8%91%b1SDK%e6%bc%94%e7%a4%ba%e7%a8%8b%e5%ba%8f",
+  "signature": "f22f1bda458daa82e32c094fb8b8f153edb51413"
+}
+</pre></li>
 <li><p>回调调用示例：</p>
-<pre>{
-  &quot;app_id&quot;: &quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,
-  &quot;uid&quot;: &quot;ZhangSan&quot;,
-  &quot;callback&quot;: &quot;https%3a%2f%2fwww.callback.com&quot;,
-  &quot;signature&quot;: &quot;86b1f33f4e447cdfc2fc6a42ec30243231cb6206&quot;
-}</pre></li></ul>
+<pre>
+{
+  "app_id": "IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4",
+  "uid": "ZhangSan",
+  "callback": "https%3a%2f%2fwww.callback.com",
+  "signature": "86b1f33f4e447cdfc2fc6a42ec30243231cb6206"
+}
+</pre></li></ul>
 
 ==== 返回参数： ====
 
@@ -335,12 +361,14 @@ Accept: application/json</pre>
 
 ==== 返回示例： ====
 
-<pre>{
-    &quot;status&quot;: 200,
-    &quot;description&quot;: &quot;success&quot;,
-    &quot;event_id&quot;: &quot;f9929de7e8350eebc64e7fbb0504e4e10549d79e&quot;,
-    &quot;signature&quot;: &quot;ae8bd0970efbe4fa46413ae65a1bf7b4eda8a181&quot;
-}</pre>
+<pre>
+{
+    "status": 200,
+    "description": "success",
+    "event_id": "f9929de7e8350eebc64e7fbb0504e4e10549d79e",
+    "signature": "ae8bd0970efbe4fa46413ae65a1bf7b4eda8a181"
+}
+</pre>
 === 复验验证结果的方法（Check YangAuth Token） ===
 
 <hr>
@@ -350,8 +378,10 @@ Accept: application/json</pre>
 </blockquote>
 ==== 请求方式： ====
 
-<pre>GET https://api.sdk.yangcong.com/query_auth_token HTTP/1.1
-Accept: application/json</pre>
+<pre>
+GET https://api.sdk.yangcong.com/query_auth_token HTTP/1.1
+Accept: application/json
+</pre>
 ==== 请求参数： ====
 
 {|
@@ -378,11 +408,13 @@ Accept: application/json</pre>
 
 ==== 请求示例： ====
 
-<pre>{
-  &quot;app_id&quot;: &quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,
-  &quot;auth_token&quot;: &quot;47450fc0ee4df021838f125b0c36125790a76189&quot;,
-  &quot;signature&quot;: &quot;2e62fd57b3b8c8e652c691ef2f13a89636d30ac4&quot;
-}</pre>
+<pre>
+{
+  "app_id": "IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4",
+  "auth_token": "47450fc0ee4df021838f125b0c36125790a76189",
+  "signature": "2e62fd57b3b8c8e652c691ef2f13a89636d30ac4"
+}
+</pre>
 ==== 返回参数： ====
 
 {|
@@ -411,16 +443,20 @@ Accept: application/json</pre>
 
 <ul>
 <li><p>当用户还没完成验证操作的时候：</p>
-<pre>{
-&quot;status&quot;: 608,
-&quot;description&quot;: &quot;auth token not exist&quot;
-}</pre></li>
+<pre>
+{
+    "status": 608,
+    "description": "auth token not exist"
+}
+</pre></li>
 <li><p>当用户已经完成验证操作的时候：</p>
-<pre>{
-&quot;status&quot;: 200,
-&quot;description&quot;: &quot;success&quot;,
-&quot;signature&quot;: &quot;46056f8db0faa877bc0e986f071955014b4bafeb&quot;
-}</pre></li></ul>
+<pre>
+{
+    "status": 200,
+    "description": "success",
+    "signature": "46056f8db0faa877bc0e986f071955014b4bafeb"
+}
+</pre></li></ul>
 
 == 签名规则（Signature Rules） ==
 
@@ -430,62 +466,82 @@ Accept: application/json</pre>
 </blockquote>
 === 签名基本格式: ===
 
-<pre>SHA1($ParamKey1=$ParamValue1$ParamKey2=$ParamValue2...$AppKey)</pre>
+<pre>
+SHA1($ParamKey1=$ParamValue1$ParamKey2=$ParamValue2...$AppKey)
+</pre>
 === 签名基本示例： ===
 
 ==== 基本示例授权： ====
 
-<pre>{
-  &quot;app_id&quot;: &quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,
-  &quot;app_key&quot;: &quot;ELD0DNzMYep7m6Uo1v3v&quot;
-}</pre>
+<pre>
+{
+  "app_id": "IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4",
+  "app_key": "ELD0DNzMYep7m6Uo1v3v"
+}
+</pre>
 ==== 获取二维码内容并发起验证事件（Get YangAuth QrCode） ====
 
 <ul>
 <li><p>默认调用示例：</p>
-<pre>Signature = SHA1(&quot;{0}={1}{2}&quot;,&quot;app_id&quot;,$AppId,$AppKey)
-Signature = SHA1(&quot;{0}={1}{2}&quot;,&quot;app_id&quot;,&quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,&quot;ELD0DNzMYep7m6Uo1v3v&quot;)
-Signature = &quot;a324467d570715b04297c0b602700a1cbbd335c6&quot;</pre></li>
+<pre>
+Signature = SHA1("{0}={1}{2}","app_id",$AppId,$AppKey)
+Signature = SHA1("{0}={1}{2}","app_id","IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4","ELD0DNzMYep7m6Uo1v3v")
+Signature = "a324467d570715b04297c0b602700a1cbbd335c6"
+</pre></li>
 <li><p>定制调用示例：</p>
-<pre>Signature = SHA1(&quot;{0}={1}{2}={3}{4}={5}{6}={7}{8}&quot;,&quot;action_details&quot;,$ActionDetail,&quot;action_type&quot;,$ActionType,&quot;app_id&quot;,$AppId,&quot;auth_type&quot;,$AuthType,$AppKey)
-Signature = SHA1(&quot;{0}={1}{2}={3}{4}={5}{6}={7}{8}&quot;,&quot;action_details&quot;,&quot;来自洋葱SDK演示程序&quot;,&quot;action_type&quot;,&quot;扫码&quot;,&quot;app_id&quot;,&quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,&quot;auth_type&quot;,3,&quot;ELD0DNzMYep7m6Uo1v3v&quot;)
-Signature = &quot;cb16160f9c20c612367db826836e41d37987b9f2&quot;</pre></li>
+<pre>
+Signature = SHA1("{0}={1}{2}={3}{4}={5}{6}={7}{8}","action_details",$ActionDetail,"action_type",$ActionType,"app_id",$AppId,"auth_type",$AuthType,$AppKey)
+Signature = SHA1("{0}={1}{2}={3}{4}={5}{6}={7}{8}","action_details","来自洋葱SDK演示程序","action_type","扫码","app_id","IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4","auth_type",3,"ELD0DNzMYep7m6Uo1v3v")
+Signature = "cb16160f9c20c612367db826836e41d37987b9f2"
+</pre></li>
 <li><p>回调调用示例：</p>
-<pre>Signature = SHA1(&quot;{0}={1}{2}={3}{4}&quot;,&quot;app_id&quot;,$AppId,&quot;callback&quot;,$Callback,$AppKey)
-Signature = SHA1(&quot;{0}={1}{2}={3}{4}&quot;,&quot;app_id&quot;,&quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,&quot;callback&quot;,&quot;https://www.callback.com&quot;,&quot;ELD0DNzMYep7m6Uo1v3v&quot;)
-Signature = &quot;9baa5a9dc00baa5f10e85696231bef521322679b&quot;</pre></li></ul>
+<pre>
+Signature = SHA1("{0}={1}{2}={3}{4}","app_id",$AppId,"callback",$Callback,$AppKey)
+Signature = SHA1("{0}={1}{2}={3}{4}","app_id","IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4","callback","https://www.callback.com","ELD0DNzMYep7m6Uo1v3v")
+Signature = "9baa5a9dc00baa5f10e85696231bef521322679b"
+</pre></li></ul>
 
 ==== 查询验证事件的结果（Check YangAuth Result） ====
 
 <ul>
 <li><p>默认调用示例：</p>
-<pre>Signature = SHA1(&quot;{0}={1}{2}={3}{4}&quot;,&quot;app_id&quot;,$AppId,&quot;event_id&quot;,$EventId,$AppKey)
-Signature = SHA1(&quot;{0}={1}{2}={3}{4}&quot;,&quot;app_id&quot;,&quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,&quot;event_id&quot;,&quot;7e6d347b197d40b193804a53106681185e66657e&quot;,&quot;ELD0DNzMYep7m6Uo1v3v&quot;)
-Signature = &quot;fe1ec067f281b1e138370d1c1aae68f4f9168b00&quot;</pre></li></ul>
+<pre>
+Signature = SHA1("{0}={1}{2}={3}{4}","app_id",$AppId,"event_id",$EventId,$AppKey)
+Signature = SHA1("{0}={1}{2}={3}{4}","app_id","IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4","event_id","7e6d347b197d40b193804a53106681185e66657e","ELD0DNzMYep7m6Uo1v3v")
+Signature = "fe1ec067f281b1e138370d1c1aae68f4f9168b00"
+</pre></li></ul>
 
 ==== 发起推送验证事件（Ask YangAuth Push） ====
 
 <ul>
 <li><p>默认调用示例：</p>
-<pre>Signature = SHA1(&quot;{0}={1}{2}={3}{4}&quot;,&quot;app_id&quot;,$AppId,&quot;uid&quot;,$UserId,$AppKey)
-Signature = SHA1(&quot;{0}={1}{2}={3}{4}&quot;,&quot;app_id&quot;,&quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,&quot;uid&quot;,&quot;ZhangSan&quot;,&quot;ELD0DNzMYep7m6Uo1v3v&quot;)
-Signature = &quot;85b10201427c202c923ac6e9d54d156c0fcdd1aa&quot;</pre></li>
+<pre>
+Signature = SHA1("{0}={1}{2}={3}{4}","app_id",$AppId,"uid",$UserId,$AppKey)
+Signature = SHA1("{0}={1}{2}={3}{4}","app_id","IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4","uid","ZhangSan","ELD0DNzMYep7m6Uo1v3v")
+Signature = "85b10201427c202c923ac6e9d54d156c0fcdd1aa"
+</pre></li>
 <li><p>定制调用示例：</p>
-<pre>Signature = SHA1(&quot;{0}={1}{2}={3}{4}={5}{6}={7}{8}={9}{10}&quot;,&quot;action_details&quot;,$ActionDetail,&quot;action_type&quot;,$ActionType,&quot;app_id&quot;,$AppId,&quot;auth_type&quot;,$AuthType,&quot;uid&quot;,$UserId,$AppKey)
-Signature = SHA1(&quot;{0}={1}{2}={3}{4}={5}{6}={7}{8}={9}{10}&quot;,&quot;action_details&quot;,&quot;来自洋葱SDK演示程序&quot;,&quot;action_type&quot;,&quot;推送&quot;,&quot;app_id&quot;,&quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,&quot;auth_type&quot;,3,&quot;uid&quot;,&quot;ZhangSan&quot;,&quot;ELD0DNzMYep7m6Uo1v3v&quot;)
-Signature = &quot;f22f1bda458daa82e32c094fb8b8f153edb51413&quot;</pre></li>
+<pre>
+Signature = SHA1("{0}={1}{2}={3}{4}={5}{6}={7}{8}={9}{10}","action_details",$ActionDetail,"action_type",$ActionType,"app_id",$AppId,"auth_type",$AuthType,"uid",$UserId,$AppKey)
+Signature = SHA1("{0}={1}{2}={3}{4}={5}{6}={7}{8}={9}{10}","action_details","来自洋葱SDK演示程序","action_type","推送","app_id","IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4","auth_type",3,"uid","ZhangSan","ELD0DNzMYep7m6Uo1v3v")
+Signature = "f22f1bda458daa82e32c094fb8b8f153edb51413"
+</pre></li>
 <li><p>回调调用示例：</p>
-<pre>Signature = SHA1(&quot;{0}={1}{2}={3}{4}={5}{6}&quot;,&quot;app_id&quot;,$AppId,&quot;callback&quot;,$Callback,&quot;uid&quot;,$UserId,$AppKey)
-Signature = SHA1(&quot;{0}={1}{2}={3}{4}={5}{6}&quot;,&quot;app_id&quot;,&quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,&quot;callback&quot;,&quot;https://www.callback.com&quot;,&quot;uid&quot;,&quot;ZhangSan&quot;,&quot;ELD0DNzMYep7m6Uo1v3v&quot;)
-Signature = &quot;86b1f33f4e447cdfc2fc6a42ec30243231cb6206&quot;</pre></li></ul>
+<pre>
+Signature = SHA1("{0}={1}{2}={3}{4}={5}{6}","app_id",$AppId,"callback",$Callback,"uid",$UserId,$AppKey)
+Signature = SHA1("{0}={1}{2}={3}{4}={5}{6}","app_id","IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4","callback","https://www.callback.com","uid","ZhangSan","ELD0DNzMYep7m6Uo1v3v")
+Signature = "86b1f33f4e447cdfc2fc6a42ec30243231cb6206"
+</pre></li></ul>
 
 ==== 复验验证结果的方法（Check YangAuth Token） ====
 
 <ul>
 <li><p>默认调用示例：</p>
-<pre>Signature = SHA1(&quot;{0}={1}{2}={3}{4}&quot;,&quot;app_id&quot;,$AppId,&quot;auth_token&quot;,$AuthToken,$AppKey)
-Signature = SHA1(&quot;{0}={1}{2}={3}{4}&quot;,&quot;app_id&quot;,&quot;IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4&quot;,&quot;auth_token&quot;,&quot;47450fc0ee4df021838f125b0c36125790a76189&quot;,&quot;ELD0DNzMYep7m6Uo1v3v&quot;)
-Signature = &quot;2e62fd57b3b8c8e652c691ef2f13a89636d30ac4&quot;</pre></li></ul>
+<pre>
+Signature = SHA1("{0}={1}{2}={3}{4}","app_id",$AppId,"auth_token",$AuthToken,$AppKey)
+Signature = SHA1("{0}={1}{2}={3}{4}","app_id","IXgdZ1A7CFUej2ytUbVjFJKS5ICiorw4","auth_token","47450fc0ee4df021838f125b0c36125790a76189","ELD0DNzMYep7m6Uo1v3v")
+Signature = "2e62fd57b3b8c8e652c691ef2f13a89636d30ac4"
+</pre></li></ul>
 
 == 状态码列表（Status Code List） ==
 
